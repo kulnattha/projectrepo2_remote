@@ -1,2 +1,6 @@
 initial file
+<<<<<<< HEAD
 Content added on main
+=======
+Content added on feature
+>>>>>>> feature2
